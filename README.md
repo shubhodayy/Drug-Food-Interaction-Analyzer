@@ -159,3 +159,8 @@ Improved project documentation as part of collaborative development.
 ## Contribution
 
 This project is developed collaboratively. Contributions and improvements to the documentation and application are welcome.
+
+Contributed to improving project documentation.
+
+notepad README.md
+
