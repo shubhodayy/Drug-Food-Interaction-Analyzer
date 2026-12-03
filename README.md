@@ -121,3 +121,8 @@ python ml/evaluation/evaluate_model.py
 ## ⚖️ Scientific & Medical Disclaimer
 
 > **This platform is intended for research and educational purposes only and is not a substitute for professional medical advice. Interaction results should be verified using authoritative clinical sources and a qualified healthcare professional. Do not start, stop, or modify prescription drug regimens based solely on computational predictions.**
+
+
+## Documentation
+
+Contributed to improving project documentation.
