@@ -125,4 +125,4 @@ python ml/evaluation/evaluate_model.py
 
 ## Documentation
 
-Contributed to improving project documentation.
+Improved project documentation as part of collaborative development.
