@@ -126,3 +126,36 @@ python ml/evaluation/evaluate_model.py
 ## Documentation
 
 Improved project documentation as part of collaborative development.
+
+---
+
+## Project Objectives
+
+- To provide information about possible drug-food interactions.
+- To help users understand potential interaction risks.
+- To present interaction predictions in an easy-to-understand format.
+
+## Key Features
+
+- Drug and food interaction analysis.
+- Prediction results with risk information.
+- User-friendly interface.
+- Detailed interaction explanations.
+
+## Project Workflow
+
+1. User enters the required drug and food information.
+2. The system processes the input.
+3. The prediction model analyzes possible interactions.
+4. Results are displayed to the user.
+
+## Future Enhancements
+
+- Improve prediction accuracy.
+- Add more drug and food interaction datasets.
+- Improve the user interface.
+- Provide detailed research references.
+
+## Contribution
+
+This project is developed collaboratively. Contributions and improvements to the documentation and application are welcome.
