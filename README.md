@@ -162,5 +162,74 @@ This project is developed collaboratively. Contributions and improvements to the
 
 Contributed to improving project documentation.
 
-notepad README.md
+
+## Project Features
+
+The Drug-Food Interaction Analyzer is designed to explore potential interactions between medicines and food ingredients.
+
+### 1. Drug Information
+- Provides information about selected medicines.
+- Helps users explore drug-related details.
+- Organizes medicine information for easier understanding.
+
+### 2. Food Information
+- Allows users to explore different food ingredients.
+- Supports food-related interaction analysis.
+- Helps identify ingredients that may require further investigation.
+
+### 3. Interaction Prediction
+- Uses machine learning techniques to analyze drug-food combinations.
+- Presents predicted interaction results.
+- Helps users understand potential relationships between medicines and food.
+
+### 4. Model Evaluation
+- Supports evaluation of machine learning models.
+- Uses performance metrics to understand prediction quality.
+- Helps identify areas for future model improvement.
+
+### 5. Explainability
+- Aims to make prediction results easier to understand.
+- Uses explainability techniques to explore important prediction features.
+- Helps users interpret model outputs.
+
+## Project Workflow
+
+1. Collect and prepare the required dataset.
+2. Clean and preprocess the input data.
+3. Extract relevant features.
+4. Train the machine learning model.
+5. Evaluate model performance.
+6. Generate predictions for selected inputs.
+7. Present the results through the application interface.
+
+## Technologies Used
+
+- Python for backend development and machine learning.
+- FastAPI for API development.
+- React for frontend development.
+- JavaScript for frontend functionality.
+- Pandas and NumPy for data processing.
+- Scikit-learn and XGBoost for machine learning.
+- SHAP for model explainability.
+- Docker for application containerization.
+
+## Future Improvements
+
+- Improve prediction performance using better datasets.
+- Add more drug and food combinations.
+- Improve the presentation of prediction results.
+- Add more detailed explanations for model outputs.
+- Expand testing and evaluation.
+- Improve the overall user interface.
+
+## Limitations
+
+- Predictions depend on the quality and availability of training data.
+- Model outputs may not represent confirmed clinical interactions.
+- Some drug-food combinations may have limited available evidence.
+- Results should be verified using reliable medical references.
+
+## Medical Disclaimer
+
+This project is intended for research and educational purposes only. It is not a substitute for professional medical advice. Users should consult qualified healthcare professionals before making medication or dietary decisions based on interaction information.
 
