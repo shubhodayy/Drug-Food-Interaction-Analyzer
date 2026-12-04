@@ -231,5 +231,65 @@ The Drug-Food Interaction Analyzer is designed to explore potential interactions
 
 ## Medical Disclaimer
 
-This project is intended for research and educational purposes only. It is not a substitute for professional medical advice. Users should consult qualified healthcare professionals before making medication or dietary decisions based on interaction information.
+This project is intended for research and educational purposes only. It is not a substitute for professional medical advice. Users should consult qualified healthcare professionals before making medication or dietary decisions based on interaction information.Installation and Setup
+
+Follow these steps to run the Drug-Food Interaction Analyzer locally.
+
+Prerequisites
+
+Make sure the following tools are installed:
+
+- Python
+- Node.js and npm
+- Git
+- Docker (optional)
+
+Clone the Repository
+
+git clone https://github.com/shubhodayy/Drug-Food-Interaction-Analyzer.git
+cd Drug-Food-Interaction-Analyzer
+
+Backend Setup
+
+1. Navigate to the backend directory.
+2. Create a Python virtual environment.
+3. Install the required dependencies.
+4. Start the FastAPI server.
+
+Example:
+
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+
+Frontend Setup
+
+1. Navigate to the frontend directory.
+2. Install the required packages.
+3. Start the development server.
+
+npm install
+npm run dev
+
+Running with Docker
+
+If Docker configuration is available, the application can also be started using Docker Compose.
+
+docker compose up --build
+
+Testing and Validation
+
+Testing is an important part of the development process.
+
+- Verify that the backend starts successfully.
+- Check whether the frontend connects to the backend.
+- Test different drug and food combinations.
+- Verify that API responses are returned correctly.
+- Check how the application handles invalid or missing inputs.
+- Review prediction outputs and model evaluation results.
+
+Conclusion
+
+The Drug-Food Interaction Analyzer combines web development and machine learning to explore potential drug-food interactions. The project provides a foundation for further improvements in data quality, model evaluation, explainability, and application usability.
+
 
