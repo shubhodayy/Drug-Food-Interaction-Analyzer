@@ -8,7 +8,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<ScreeningStudioPage />} />
-      <Route path="/analyze" element={<ScreeningStudioPage />} />
+      <Route path="/home" element={<ScreeningStudioPage />} />
       <Route path="/explorer" element={<ExplorerPage />} />
       <Route path="/batch" element={<BatchPage />} />
       <Route path="/history" element={<HistoryPage />} />
